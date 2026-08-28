@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body { 
+    display: flex;
+    height: 100vh;
+}
+
+#btn-color {
+    margin: 50vh auto;
+    height: 70px;
+    width: 250px;
+    font-size: 2rem;
+    border-radius: 8px;
+    border: 1px solid black;
+    background: transparent;
+    cursor: pointer;
+}
